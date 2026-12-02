@@ -1,0 +1,8 @@
+# ClipForge runtime dependencies.
+# FFmpeg is a separate binary, not a Python package: see INSTALLATION.md.
+#
+# Versions verified on Python 3.14 / Windows 10 (i7-6500U, 8 GB).
+numpy==2.5.4
+opencv-python-headless==5.0.0.93
+faster-whisper==1.2.1
+psutil==7.2.2

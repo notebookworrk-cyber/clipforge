@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ClipForge — local clip studio</title>
+<link rel="stylesheet" href="/styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c5cff'/><path d='M11 9l12 7-12 7z' fill='white'/></svg>" />
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark">▶</span>
+    <span>ClipForge</span>
+    <span class="brand-tag">local</span>
+  </a>
+  <nav class="nav">
+    <a href="#/" data-nav="home">Projects</a>
+    <a href="#/queue" data-nav="queue">Render queue <span id="queue-count" class="pill hidden">0</span></a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <div class="machine" id="machine">checking hardware…</div>
+</header>
+
+<main id="view"></main>
+<div id="modal-root"></div>
+<div id="toast-root" class="toast-root"></div>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
